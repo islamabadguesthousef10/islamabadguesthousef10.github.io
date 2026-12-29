@@ -3,57 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guest House F-10/4, Islamabad</title>
+<title>Islamabad Guest House | F-10/4, Islamabad</title>
 <style>
-  body { margin: 0; font-family: Arial, sans-serif; background: #f6f3ec; color: #0f2336; }
-  header { background: #0f2336; color: #fff; padding: 28px 18px; text-align: center; }
-  h1 { margin: 0 0 8px; font-size: 24px; letter-spacing: 1px; }
-  p { margin: 6px 0; line-height: 1.5; }
-  .btn { display: inline-block; padding: 12px 20px; margin: 6px 4px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 14px; }
-  .gold { background: #c5a059; color: #0f2336; }
-  .outline { border: 1px solid #fff; color: #fff; }
-  .wa { background: #25d366; color: #fff; }
-  .card { background: #fff; margin: 16px; padding: 16px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
-  img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .bar { position: sticky; bottom: 0; background: #0f2336; padding: 10px; display: flex; justify-content: space-around; }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+  body { background: #f4f6f8; color: #0f2336; padding-bottom: 70px; }
+  nav { background: #0f2336; color: #fff; text-align: center; padding: 16px 12px; position: sticky; top: 0; z-index: 10; }
+  nav h2 { font-size: 16px; letter-spacing: 1px; margin-bottom: 10px; }
+  nav a { color: #d8e1e8; text-decoration: none; margin: 0 12px; font-size: 14px; }
+  .hero-img { width: 100%; display: block; max-height: 440px; object-fit: cover; }
+  .hero { background: #0f2336; color: #fff; padding: 28px 20px; }
+  .tag { color: #c5a059; font-size: 11px; letter-spacing: 2px; font-weight: bold; margin-bottom: 10px; }
+  .hero h1 { font-size: 28px; line-height: 1.25; margin-bottom: 12px; }
+  .hero p { color: #cfd8e3; font-size: 15px; line-height: 1.5; margin-bottom: 20px; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 14px; margin: 4px 6px 4px 0; }
+  .btn-gold { background: #c5a059; color: #0f2336; }
+  .btn-outline { border: 1px solid #fff; color: #fff; }
+  .section { padding: 24px 16px; max-width: 700px; margin: auto; }
+  .card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,0.08); margin-bottom: 22px; text-align: center; }
+  .card img { width: 100%; height: 240px; object-fit: cover; display: block; }
+  .card-body { padding: 20px; }
+  .card h3 { font-size: 20px; margin-bottom: 12px; color: #0f2336; }
+  .card ul { list-style: none; color: #4a5568; font-size: 14px; line-height: 1.9; margin-bottom: 18px; }
+  .btn-teal { display: block; background: #134e4a; color: #fff; padding: 14px; border-radius: 8px; text-decoration: none; font-weight: bold; letter-spacing: 1px; }
+  .contact { background: #0f2336; color: #fff; padding: 36px 18px; text-align: center; }
+  .contact h2 { font-size: 26px; margin: 10px 0; }
+  .c-box { border: 1px solid #2b445c; border-radius: 10px; padding: 18px; margin: 16px auto; max-width: 400px; }
+  .c-box a { display: block; color: #fff; margin-top: 8px; font-size: 16px; }
+  .map-link { display: inline-block; color: #fff; margin-top: 18px; font-size: 15px; }
+  .lang-btn { position: fixed; right: 16px; bottom: 78px; background: #fff; color: #0f2336; border: none; width: 48px; height: 48px; border-radius: 50%; font-weight: bold; box-shadow: 0 3px 10px rgba(0,0,0,0.3); cursor: pointer; z-index: 20; }
+  .bottom-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; padding: 8px 12px; display: flex; gap: 10px; box-shadow: 0 -2px 10px rgba(0,0,0,0.1); z-index: 20; }
+  .bottom-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px; }
+  .b-call { background: #0f2336; color: #fff; }
+  .b-wa { background: #25d366; color: #fff; }
 </style>
 </head>
 <body>
 
-<header>
-  <h1>ISLAMABAD GUEST HOUSE</h1>
-  <p>Clean, comfortable furnished rooms in F-10/4, Islamabad.</p>
-  <a class="btn gold" href="https://wa.me">Book Stay</a>
-  <a class="btn outline" href="https://goo.gl" target="_blank">View Location</a>
-</header>
+<nav>
+  <h2>ISLAMABAD GUEST HOUSE</h2>
+  <a href="#about">About</a>
+  <a href="#rooms">Rooms</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-<div class="card">
-  <img src="https://netlify.app" alt="Exterior">
-  <h3>Rooms &amp; Rates</h3>
-  <p><strong>Standard Rate: PKR 6,700 / night</strong></p>
-  <p>Deluxe Couple Room, Family Twin Room, Standard Suite &amp; Executive Suite with AC, High-Speed Wi-Fi &amp; Attached Bath.</p>
-  <div class="grid">
-    <img src="https://netlify.app" alt="Room 1">
-    <img src="https://netlify.app" alt="Room 2">
-    <img src="https://netlify.app" alt="Suite">
-    <img src="https://netlify.app" alt="Bathroom">
+<img class="hero-img" src="https://netlify.app" alt="Islamabad Guest House">
+
+<div class="hero" id="about">
+  <div class="tag">COMFORT • CONVENIENCE • HOSPITALITY</div>
+  <h1 id="t-title">Your Comfortable Stay in Islamabad</h1>
+  <p id="t-sub">Clean, peaceful furnished rooms in Sector F-10/4, Islamabad — ideal for families, couples &amp; business travelers. Standard Rate: PKR 6,700 / night.</p>
+  <a class="btn btn-gold" href="https://wa.me">Book Stay</a>
+  <a class="btn btn-outline" href="https://goo.gl" target="_blank">View Location</a>
+</div>
+
+<div class="section" id="rooms">
+  <div class="card">
+    <img src="https://netlify.app" alt="Deluxe Couple Room">
+    <div class="card-body">
+      <h3>Deluxe Couple Room</h3>
+      <ul>
+        <li>Double bed, ideal for couples</li>
+        <li>Plush bedding and pillows</li>
+        <li>Air conditioning (AC)</li>
+        <li>Wi-Fi in the room</li>
+        <li>Attached private bathroom</li>
+      </ul>
+      <a class="btn-teal" href="https://wa.me">BOOK NOW</a>
+    </div>
   </div>
-  <a class="btn gold" href="https://wa.me">Book on WhatsApp</a>
+
+  <div class="card">
+    <img src="https://netlify.app" alt="Family Twin Room">
+    <div class="card-body">
+      <h3>Family Twin Room</h3>
+      <ul>
+        <li>Spacious room for families</li>
+        <li>Air conditioning &amp; heating</li>
+        <li>High-speed Wi-Fi</li>
+        <li>Attached clean bathroom</li>
+      </ul>
+      <a class="btn-teal" href="https://wa.me">BOOK NOW</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://netlify.app" alt="Executive Suite">
+    <div class="card-body">
+      <h3>Executive Suite</h3>
+      <ul>
+        <li>Luxury furnishings &amp; seating</li>
+        <li>Air conditioning &amp; Wi-Fi</li>
+        <li>Modern attached bathroom</li>
+      </ul>
+      <a class="btn-teal" href="https://wa.me">BOOK NOW</a>
+    </div>
+  </div>
 </div>
 
-<div class="card">
-  <h3>Location &amp; Contact</h3>
-  <p><strong>Address:</strong> Sector F-10/4, Islamabad</p>
-  <p><strong>Nawaz:</strong> 0316 0011141</p>
-  <p><strong>Booking Contact:</strong> 0355 4561907</p>
-  <a class="btn gold" href="https://goo.gl" target="_blank">Open Google Maps</a>
+<div class="contact" id="contact">
+  <div class="tag">WE ARE HAPPY TO HELP</div>
+  <h2>Contact &amp; Booking</h2>
+  <p style="color:#cfd8e3;font-size:14px;">Call or WhatsApp us for room availability and bookings.</p>
+
+  <div class="c-box">
+    <strong>Nawaz</strong>
+    <a href="tel:+923160011141">0316 0011141</a>
+    <a href="https://wa.me">WhatsApp Nawaz</a>
+  </div>
+
+  <div class="c-box">
+    <strong>Booking Contact</strong>
+    <a href="tel:+923554561907">0355 4561907</a>
+    <a href="https://wa.me">WhatsApp</a>
+  </div>
+
+  <a class="map-link" href="https://goo.gl" target="_blank">F-10/4, Islamabad — Open Google Maps</a>
+  <p style="color:#8fa3b8;font-size:12px;margin-top:24px;">© 2026 Islamabad Guest House</p>
 </div>
 
-<div class="bar">
-  <a class="btn outline" href="tel:+923160011141">Call Now</a>
-  <a class="btn wa" href="https://wa.me">WhatsApp</a>
+<button class="lang-btn" onclick="toggleLang()" id="lbtn">اردو</button>
+
+<div class="bottom-bar">
+  <a class="b-call" href="tel:+923160011141">Call +923160011141</a>
+  <a class="b-wa" href="https://wa.me">WhatsApp us</a>
 </div>
 
+<script>
+let ur = false;
+function toggleLang() {
+  ur = !ur;
+  document.getElementById('t-title').innerText = ur ? 'اسلام آباد میں آپ کا آرام دہ قیام' : 'Your Comfortable Stay in Islamabad';
+  document.getElementById('t-sub').innerText = ur ? 'ایف-10/4 اسلام آباد میں صاف ستھرے اور پرآسائش کمرے — فیملیز اور مسافروں کے لیے بہترین۔' : 'Clean, peaceful furnished rooms in Sector F-10/4, Islamabad — ideal for families, couples & business travelers. Standard Rate: PKR 6,700 / night.';
+  document.getElementById('lbtn').innerText = ur ? 'EN' : 'اردو';
+}
+</script>
 </body>
 </html>
